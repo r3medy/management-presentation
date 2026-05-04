@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "pptx-generator": {
+      "source": "MiniMax-AI/skills",
+      "sourceType": "github",
+      "skillPath": "skills/pptx-generator/SKILL.md",
+      "computedHash": "343583bb7a3286b74f5a9a499089a697242e44cf781319ad547dbc08f3ab7f4c"
+    }
+  }
+}
