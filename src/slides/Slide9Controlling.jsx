@@ -13,7 +13,7 @@ export default function Slide9Controlling() {
           <h3 className="col-heading">Key Performance Indicators</h3>
           <div className="kpi-grid">
             {[
-              { value: "100%", label: "On-time booth setup: zero late openings" },
+              { value: "80%", label: "On-time booth setup: zero late openings" },
               { value: "≥ 70", label: "Client Net Promoter Score target" },
               { value: "≥ $500K", label: "Revenue per quarter" },
               { value: "≥ 12%", label: "Average sales increase after event" },

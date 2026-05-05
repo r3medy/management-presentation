@@ -38,7 +38,7 @@ export default function Slide7_5SWOT() {
           </div>
           <ul className="swot-list">
             <li><strong>High Dependency:</strong> Small team size creates heavy reliance during peak periods.</li>
-            <li><strong>Regional Focus:</strong> National expansion remains a goal rather than a reality.</li>
+            <li><strong>Regional Focus:</strong> International expansion is a goal rather than a reality.</li>
             <li><strong>Operational Pressure:</strong> Intense demand to maintain 100% on-time delivery.</li>
           </ul>
         </div>
