@@ -10,7 +10,7 @@ export default function Slide6Planning() {
 
       <div className="two-col">
         <div>
-          <h3 className="col-heading">Short-Term Goals</h3>
+          <h3 className="col-heading">Short-Term Goals (Operational)</h3>
           <ul
             style={{
               fontFamily: "var(--font-sans)",
@@ -43,7 +43,7 @@ export default function Slide6Planning() {
           </ul>
         </div>
         <div>
-          <h3 className="col-heading">Long-Term Goals</h3>
+          <h3 className="col-heading">Long-Term Goals (Strategic)</h3>
           <ul
             style={{
               fontFamily: "var(--font-sans)",
@@ -105,28 +105,6 @@ export default function Slide6Planning() {
               marginTop: "4px",
             }}>
             Industry databases, conference portals, CRM, operations analysts
-          </p>
-        </div>
-        <div>
-          <span
-            style={{
-              fontFamily: "var(--font-sans)",
-              fontSize: "clamp(10px, 0.85vw, 12px)",
-              textTransform: "uppercase",
-              letterSpacing: "0.14em",
-              color: "var(--brown-light)",
-            }}>
-            Action Plan
-          </span>
-          <p
-            style={{
-              fontFamily: "var(--font-sans)",
-              fontSize: "clamp(12px, 1.1vw, 15px)",
-              fontWeight: 500,
-              color: "var(--brown-dark)",
-              marginTop: "4px",
-            }}>
-            Scan &rarr; Filter &rarr; Rank &rarr; Hand Off
           </p>
         </div>
       </div>
